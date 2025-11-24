@@ -33,7 +33,7 @@ public class Finder {
                   .create();
           MyUserNameGitHub userInfo = gson.fromJson(json, MyUserNameGitHub.class);
           if(userInfo.items() == null || userInfo.items().isEmpty()){
-                throw new UserNotFoundException("Usuário não encontrado");
+                throw new UserNotFoundException("Usuário não encontrado!");
           }
             System.out.println(userInfo);
         }catch(UserNotFoundException e){
